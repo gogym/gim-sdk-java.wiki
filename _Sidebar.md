@@ -1,57 +1,44 @@
 # GIM IM SDK Wiki
 
-**中文** | [English](en/Home)
+[**中文**](Home) | [**English**](Home-EN)
 
-## 文档目录
+## 文档目录 / Documentation
 
-### 入门
-- [首页](Home)
-- [快速开始](快速开始)
-- [架构概览](架构概览)
+### 入门 / Getting Started
 
-### 核心概念
-- [Packet 与协议编解码](核心概念：Packet与协议编解码)
-- [连接与认证](核心概念：连接与认证)
-- [SPI 扩展点](核心概念：SPI扩展点)
+| 中文 | English |
+|------|---------|
+| [首页](Home) | [Home](Home-EN) |
+| [快速开始](快速开始) | [Quick Start](Quick-Start) |
+| [架构概览](架构概览) | [Architecture](Architecture-Overview) |
 
-### 消息能力
-- [单聊与群聊](消息能力：单聊与群聊)
-- [心跳与可靠投递](消息能力：心跳与可靠投递)
-- [撤回、已读与在线状态](消息能力：撤回、已读与在线状态)
+### 核心概念 / Core Concepts
 
-### 集群与运维
-- [集群部署与 Redis 集成](集群部署与Redis集成)
-- [配置参考：GimProperties](配置参考：GimProperties)
-- [健康检查与运维](健康检查与运维)
+| 中文 | English |
+|------|---------|
+| [Packet 与协议编解码](核心概念：Packet与协议编解码) | [Packet & Codec](Core-Concept-Packet-and-Codec) |
+| [连接与认证](核心概念：连接与认证) | [Connection & Auth](Core-Concept-Connection-and-Auth) |
+| [SPI 扩展点](核心概念：SPI扩展点) | [SPI Extensions](Core-Concept-SPI-Extensions) |
 
-### WebRTC 音视频
-- [1:1 通话](WebRTC：1对1通话)
-- [群视频通话（Mesh + SFU）](WebRTC：群视频通话)
+### 消息能力 / Messaging
 
----
+| 中文 | English |
+|------|---------|
+| [单聊与群聊](消息能力：单聊与群聊) | [1:1 & Group Chat](Messaging-Single-and-Group-Chat) |
+| [心跳与可靠投递](消息能力：心跳与可靠投递) | [Heartbeat & Reliability](Messaging-Heartbeat-and-Reliable-Delivery) |
+| [撤回、已读与在线状态](消息能力：撤回、已读与在线状态) | [Recall & Read & Presence](Messaging-Recall-Read-Receipt-Online-Status) |
 
-## Documentation (English)
+### 集群与运维 / Cluster & Ops
 
-### Getting Started
-- [Home](en/Home)
-- [Quick Start](en/Quick-Start)
-- [Architecture Overview](en/Architecture-Overview)
+| 中文 | English |
+|------|---------|
+| [集群部署与 Redis 集成](集群部署与Redis集成) | [Cluster & Redis](Cluster-Deployment-and-Redis) |
+| [配置参考 GimProperties](配置参考：GimProperties) | [GimProperties](Configuration-Reference-GimProperties) |
+| [健康检查与运维](健康检查与运维) | [Health & Ops](Health-Check-and-Ops) |
 
-### Core Concepts
-- [Packet & Protocol Codec](en/Core-Concept-Packet-and-Codec)
-- [Connection & Authentication](en/Core-Concept-Connection-and-Auth)
-- [SPI Extensions](en/Core-Concept-SPI-Extensions)
+### WebRTC 音视频 / WebRTC
 
-### Messaging
-- [1:1 & Group Chat](en/Messaging-Single-and-Group-Chat)
-- [Heartbeat & Reliable Delivery](en/Messaging-Heartbeat-and-Reliable-Delivery)
-- [Recall, Read Receipt & Presence](en/Messaging-Recall-Read-Receipt-Online-Status)
-
-### Cluster & Operations
-- [Cluster Deployment & Redis](en/Cluster-Deployment-and-Redis)
-- [Configuration Reference: GimProperties](en/Configuration-Reference-GimProperties)
-- [Health Check & Operations](en/Health-Check-and-Ops)
-
-### WebRTC
-- [1:1 Call](en/WebRTC-One-to-One-Call)
-- [Group Video Call (Mesh + SFU)](en/WebRTC-Group-Video-Call)
+| 中文 | English |
+|------|---------|
+| [1:1 通话](WebRTC：1对1通话) | [1:1 Call](WebRTC-One-to-One-Call) |
+| [群视频通话](WebRTC：群视频通话) | [Group Call (Mesh+SFU)](WebRTC-Group-Video-Call) |

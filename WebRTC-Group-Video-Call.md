@@ -335,7 +335,7 @@ Full field descriptions: [Configuration Reference: GimProperties](Configuration-
 - **Ending**: only the initiator may send `groupCallEnd(25)`; regular members leave with `groupCallLeave(24)`.
 - **Member changes**: drive the UI from the `action` field of `participantNotify(26)` (join/reject/leave/ended/full/busy/media).
 
-For complete assembly and signaling construction see: [example/GroupCallExample.java](../../example/src/main/java/com/example/im/GroupCallExample.java).
+For complete assembly and signaling construction see: [example/GroupCallExample.java](https://github.com/gogym/gim-sdk-java/blob/master/example/src/main/java/com/example/im/GroupCallExample.java).
 
 ## 20. Troubleshooting Cheat Sheet
 

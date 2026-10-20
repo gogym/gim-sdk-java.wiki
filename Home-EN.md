@@ -2,7 +2,7 @@
 
 Welcome to **GIM IM SDK** — a Netty + Protobuf based, out-of-the-box, cluster-ready Java IM server-side SDK.
 
-> This documentation set is also available in Chinese: [Chinese Wiki Home](../Home.md).
+> This documentation set is also available in Chinese: [Chinese Wiki Home](Home).
 
 ## Introduction
 
@@ -119,7 +119,7 @@ ctx.start();   // start the Netty server
 
 ## License
 
-Apache License 2.0, see the [LICENSE](../../LICENSE) file at the project root.
+Apache License 2.0, see the [LICENSE](https://github.com/gogym/gim-sdk-java/blob/master/LICENSE) file at the project root.
 
 ## Author
 

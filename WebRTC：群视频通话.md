@@ -334,7 +334,7 @@ gim:
 - **结束**：仅发起人可发 `groupCallEnd(25)`；普通成员退出用 `groupCallLeave(24)`。
 - **成员变更**：以 `participantNotify(26)` 的 `action` 字段驱动 UI（join/reject/leave/ended/full/busy/media）。
 
-参考完整装配与信令构造：[example/GroupCallExample.java](../example/src/main/java/com/example/im/GroupCallExample.java)。
+参考完整装配与信令构造：[example/GroupCallExample.java](https://github.com/gogym/gim-sdk-java/blob/master/example/src/main/java/com/example/im/GroupCallExample.java)。
 
 ## 20. 排障速查
 
