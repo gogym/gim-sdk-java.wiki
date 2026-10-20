@@ -1,5 +1,7 @@
 # GIM IM SDK 使用文档
 
+[**中文**](Home) | [English](en/Home)
+
 欢迎使用 **GIM IM SDK** —— 基于 Netty + Protobuf 构建、开箱即用、集群就绪的 Java IM 服务端 SDK。
 
 ## 简介
@@ -37,6 +39,8 @@ GIM 把 IM 服务端的通用能力沉淀到 SDK 内部，业务方只需实现 
 - [健康检查与运维](健康检查与运维)
 - [WebRTC：1:1 通话](WebRTC：1%3A1通话)
 - [WebRTC：群视频通话（Mesh + SFU）](WebRTC：群视频通话)
+
+英文文档见 [en/Home](en/Home)。
 
 ## 环境要求
 

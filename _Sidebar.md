@@ -1,5 +1,7 @@
 # GIM IM SDK Wiki
 
+**中文** | [English](en/Home)
+
 ## 文档目录
 
 ### 入门
@@ -25,3 +27,31 @@
 ### WebRTC 音视频
 - [1:1 通话](WebRTC：1对1通话)
 - [群视频通话（Mesh + SFU）](WebRTC：群视频通话)
+
+---
+
+## Documentation (English)
+
+### Getting Started
+- [Home](en/Home)
+- [Quick Start](en/Quick-Start)
+- [Architecture Overview](en/Architecture-Overview)
+
+### Core Concepts
+- [Packet & Protocol Codec](en/Core-Concept-Packet-and-Codec)
+- [Connection & Authentication](en/Core-Concept-Connection-and-Auth)
+- [SPI Extensions](en/Core-Concept-SPI-Extensions)
+
+### Messaging
+- [1:1 & Group Chat](en/Messaging-Single-and-Group-Chat)
+- [Heartbeat & Reliable Delivery](en/Messaging-Heartbeat-and-Reliable-Delivery)
+- [Recall, Read Receipt & Presence](en/Messaging-Recall-Read-Receipt-Online-Status)
+
+### Cluster & Operations
+- [Cluster Deployment & Redis](en/Cluster-Deployment-and-Redis)
+- [Configuration Reference: GimProperties](en/Configuration-Reference-GimProperties)
+- [Health Check & Operations](en/Health-Check-and-Ops)
+
+### WebRTC
+- [1:1 Call](en/WebRTC-One-to-One-Call)
+- [Group Video Call (Mesh + SFU)](en/WebRTC-Group-Video-Call)
